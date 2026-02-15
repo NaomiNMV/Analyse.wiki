@@ -1,6 +1,6 @@
 # 👗 ClosetConnect
 
-## 1. Productbeschrijving
+## Productbeschrijving
 **ClosetConnect** is een platform waar fashionista’s hun high-end kleding kunnen verhuren aan anderen.
 
 ### Wat?
