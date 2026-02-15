@@ -1,4 +1,4 @@
-# Functionele Analyse
+# Functionele Analyse - 👗 ClosetConnect
 
 Hieronder staan de wireframes voor de twee belangrijkste schermen van **ClosetConnect**.
 
