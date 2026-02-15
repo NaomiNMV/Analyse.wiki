@@ -1,4 +1,4 @@
-# 🏗️ Conceptueel Model
+# Conceptueel Model - 👗 ClosetConnect
 
 
 Onderstaand diagram toont de datastructuur van **ClosetConnect**. Het model visualiseert hoe gebruikers, artikelen, reservaties en reviews met elkaar in verbinding staan.
