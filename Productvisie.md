@@ -1,4 +1,6 @@
 # Productvisie - 👗 ClosetConnect 
+> ### ℹ️ Project Context
+> Dit project is ontwikkeld in het kader van de module **Analyse**. Ik volg enkel deze module (geen *Advanced Programming Techniques*). De focus van deze documentatie ligt dan ook volledig op de functionele en conceptuele analyse van het platform.
 
 ## 1.1 Productbeschrijving
 **ClosetConnect** is een platform waar fashionista’s hun high-end kleding kunnen verhuren aan anderen.
