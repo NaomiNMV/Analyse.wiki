@@ -24,3 +24,11 @@ Hieronder staan de wireframes voor de twee belangrijkste schermen van **ClosetCo
 
 ---
 **💡 Tip:** Klik op de afbeeldingen om ze op ware grootte te bekijken.
+---
+
+## Overige Diagrammen
+De onderstaande onderdelen maken deel uit van de uitgebreide functionele analyse. Aangezien dit project zich momenteel in de conceptfase bevindt, worden deze diagrammen in een latere fase van de module Analyse uitgewerkt:
+
+* **Use case diagram:** Visualisatie van de interacties tussen de actoren (Huurder, Verhuurder, Admin) en het systeem.
+* **Activity diagram:** Gedetailleerde workflows van kritieke processen zoals het reservatie- en betalingsverloop.
+* **Class diagram:** Voor de huidige fase fungeert het [[Conceptueel model]] als basis voor de datastructuur en de logische opbouw van de objecten.
