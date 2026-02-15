@@ -1,8 +1,8 @@
 ### Navigatie
 
-* [[1. Productvisie]]
-* [[2. Conceptueel model]]
-* [[3. Functionele analyse]]
+* [[Productvisie]]
+* [[Conceptueel model]]
+* [[Functionele analyse]]
 
 ---
 *Laatste update: 15-02-2026*
